@@ -2,7 +2,7 @@ using Godot;
 
 public static class DiskTools
 {
-	public static Texture2D TextureFromDisk(string path)
+	public static Texture2D TextureFromDisk(string filePath)
 	{
 		Image image = Image.LoadFromFile(filePath);
 		
